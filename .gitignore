@@ -1,0 +1,18 @@
+# Backend
+recruitsage-backend/__pycache__/
+recruitsage-backend/*.pyc
+recruitsage-backend/.env
+recruitsage-backend/venv/
+recruitsage-backend/.venv/
+
+# Frontend
+recruitsage-frontend/node_modules/
+recruitsage-frontend/.next/
+recruitsage-frontend/out/
+recruitsage-frontend/build/
+recruitsage-frontend/.env.local
+recruitsage-frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
